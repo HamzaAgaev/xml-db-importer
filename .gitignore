@@ -1,0 +1,89 @@
+# Gradle
+build/
+.gradle/
+*.gradle.bak
+gradle-app.setting
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.eclipse
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# Logs
+*.log
+logs/
+
+# Compiled files
+*.o
+*.a
+*.so
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+.~*
+
+# OS files
+.DS_Store
+*.pid
+
+# Environment variables
+.env
+.env.local
+
+# Node (if used)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Out directories
+out/
+dist/
+
+# Misc
+.cache/
+.m2/
+target/
+
+# Metals
+.metals/
+.bloop/
